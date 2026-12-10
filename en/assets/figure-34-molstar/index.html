@@ -10,12 +10,12 @@
     <style>
       .container {
           display: flex;
-          justify-content: space-around; /* Adjust as needed */
-          flex-wrap: wrap; /* Allow items to wrap to the next line */
+          flex-direction: column;
+          align-items: center;
       }
 
       .item {
-          flex: 1 1 350px;
+          width: 100%;
           min-width: 0;
           margin: 5px; /* Adjust margin as needed */
           text-align: center; /* Center text within each item */
@@ -37,6 +37,11 @@
 
       .item h5 {
           text-align: center;
+          font-family: Arial, sans-serif;
+          font-size: 16px;
+          font-weight: normal;
+          line-height: 1.4;
+          color: #54585a;
           margin-block-start: 0.5em !important;;
           margin-block-end: 0.5em !important;;
       }
