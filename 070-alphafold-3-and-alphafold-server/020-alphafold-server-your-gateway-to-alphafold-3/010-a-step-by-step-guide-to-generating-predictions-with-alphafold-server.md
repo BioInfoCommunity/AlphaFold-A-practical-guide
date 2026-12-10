@@ -7,6 +7,8 @@ title: 'A step-by-step guide to generating predictions with AlphaFold Server'
 
 AlphaFold Server was designed for simple and intuitive use. For a simple introduction to the workflow, please see the video below.
 
+<iframe allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen frameborder="0" height="600" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" src="https://www.youtube-nocookie.com/embed/9ufplEgtq8w?si=Ltvak4qVT2Ktgzwd" title="YouTube video player" width="800"></iframe>
+
 AlphaFold Server Demo
 
 It is easy and straightforward to specify AlphaFold Server inputs:
