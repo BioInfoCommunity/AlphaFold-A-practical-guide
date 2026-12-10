@@ -22,7 +22,7 @@ Biological macromolecules, such as proteins and nucleic acids, rarely work in is
 
 
 
-<iframe src="../../assets/figure-34-molstar.html" title="Interactive molecular structures for Figure 34" style="width: 100%; height: 1050px; border: 0;" loading="lazy"></iframe>
+<iframe src="../../assets/figure-34-molstar/" title="Interactive molecular structures for Figure 34" style="width: 100%; height: 1050px; border: 0;" loading="lazy"></iframe>
 
 To fully understand cellular functions, we need accurate structures of complete biological complexes that include all of these molecules and modifications.
 
@@ -43,18 +43,21 @@ AlphaFold 3 represents a significant advance in multimodal molecular structure p
 </video>
 
 [7R6R](https://www.wwpdb.org/pdb?id=pdb_00007R6R) – DNA binding protein: AlphaFold 3’s prediction for a molecular complex featuring a protein (blue) bound to a double helix of DNA (pink) is a near-perfect match to the true molecular structure discovered through painstaking experiments (gray).
+{: .figure-caption}
 
 <video autoplay height="500" loop muted playsinline width="600">
 <source src="https://storage.googleapis.com/gweb-uniblog-publish-prod/original_videos/AFS-anim-7PNM.mp4">
 </video>
 
 [7PNM](https://www.wwpdb.org/pdb?id=pdb_00007PNM) – Spike protein of a common cold virus (Coronavirus OC43): AlphaFold 3’s structural prediction for a spike protein (blue) of a cold virus as it interacts with antibodies (turquoise) and simple sugars (yellow), accurately matches the true structure (gray). The animation shows the protein interacting with an antibody, then a sugar. Advancing our knowledge of such immune-system processes helps better understand coronaviruses, including COVID-19, raising possibilities for improved treatments.
+{: .figure-caption}
 
 <video autoplay height="500" loop muted playsinline width="600">
 <source src="https://storage.googleapis.com/gweb-uniblog-publish-prod/original_videos/AFS-anim-7BBV.mp4">
 </video>
 
 [7BBV](https://www.wwpdb.org/pdb?id=pdb_00007bbv) – Enzyme: AlphaFold 3’s prediction for a molecular complex featuring an enzyme protein (blue), an ion (yellow sphere) and simple sugars (yellow), along with the true structure (gray). This enzyme is found in a soil-borne fungus (Verticillium dahliae) that damages a wide range of plants. Insights into how this enzyme interacts with plant cells could help researchers develop healthier, more resilient crops.
+{: .figure-caption}
 
 ## Overview of AlphaFold 3 inputs
 
