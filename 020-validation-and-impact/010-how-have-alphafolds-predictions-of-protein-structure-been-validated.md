@@ -16,6 +16,7 @@ CASP entrants submit predicted structures for proteins. The proteins in question
 Google DeepMind entered structure predictions from AlphaFold2 into [CASP14](https://predictioncenter.org/casp14/index.cgi) in 2020. The software outperformed all the other entrants by a wide margin.
 
 ![](https://ftp.ebi.ac.uk/pub/training/2024/On-demand/AF_CASP14.gif)
+{: style="text-align: center;"}
 
 Figure 7. The ten highest scoring entries into CASP14 in 2020, based on their cumulative scores across all proteins attempted. AlphaFold2 was by far the most successful.
 {: .figure-caption}

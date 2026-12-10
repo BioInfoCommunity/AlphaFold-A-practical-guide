@@ -16,6 +16,7 @@ As of 2023, the AlphaFold Protein Structure Database (AFDB) hosts over 214 milli
 Users can search by the protein name, UniProt accession number or protein sequence.
 
 ![](https://ftp.ebi.ac.uk/pub/training/2024/On-demand/Search_Database.gif)
+{: style="text-align: center;"}
 
 
 Figure 21. You can search the AFDB in many ways, including: protein name, gene name, UniProt ID, organism name and amino acid sequence

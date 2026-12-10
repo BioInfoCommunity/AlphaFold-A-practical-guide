@@ -52,6 +52,7 @@ For several decades, it has been possible to determine protein structures at ato
 However, despite the progress made in experimental techniques, determining protein structure experimentally is inherently time and labour-consuming, and involves many troubleshooting steps. As a result, the number of known protein sequences has always been greater than the number of available protein structures. In January 2024, the number of experimental structures available in the PDB was slightly over 215,000, in comparison to the staggering ~250 million protein sequences available through UniProt.
 
 ![](https://ftp.ebi.ac.uk/pub/training/2024/On-demand/Proteins.gif)
+{: style="text-align: center;"}
 
 
 Figure 2. Unlocking protein structures. Three experimental methods used

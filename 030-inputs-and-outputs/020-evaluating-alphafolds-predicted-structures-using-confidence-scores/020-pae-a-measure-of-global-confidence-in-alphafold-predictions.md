@@ -10,6 +10,7 @@ Predicted aligned error (PAE) is a measure of how confident AlphaFold2 is in the
 Therefore, PAE is effectively a measure of how confident AlphaFold2 is that the domains are well packed and that the relative placement of the domains in the predicted structure is correct.
 
 ![](https://ftp.ebi.ac.uk/pub/training/2024/On-demand/alphafold.gif)
+{: style="text-align: center;"}
 
 Figure 16. A sample PAE (Predicted Aligned Error) plot, showing regions of high confidence (dark green) and low confidence (pale green) for the predicted structure of ferrous iron transport protein B (AlphaFold ID: [AF-Q12XU1-F1](https://alphafold.ebi.ac.uk/entry/Q12XU1)).
 {: .figure-caption}
@@ -43,6 +44,7 @@ The PAE plot will always have a dark green diagonal line running from top-left t
 If you are viewing the PAE plot on the AFDB, you can select a region of the plot. The AFDB will highlight the region or regions in question on the 3D structure, so you can examine the relationship between the sequence, the corresponding segment of the PAE plot and the structure.
 
 ![](https://ftp.ebi.ac.uk/pub/training/2024/On-demand/pae-plddt.gif)
+{: style="text-align: center;"}
 
 Figure 18. PAE and pLDDT plots for Sphingomyelinase (AlphaFold ID: [AF-P9WKQ0-F1](https://alphafold.ebi.ac.uk/entry/P9WKQ0)). The pLDDT is encoded in the colours on the protein structure (see key). PAE is represented in the square plot to the right
 {: .figure-caption}
@@ -96,6 +98,7 @@ Although pLDDT and PAE measure confidence in different aspects of the predicted 
 PAE scores should always be interpreted in conjunction with other confidence scores like pLDDT.
 
 ![](https://ftp.ebi.ac.uk/pub/training/2024/On-demand/exportin-pae-plddt.gif)
+{: style="text-align: center;"}
 
 Figure 19. PAE and pLDDT plots for Exportin-4 (AlphaFold ID: [AF-A0A1I9LPW2-F1](https://alphafold.ebi.ac.uk/entry/A0A1I9LPW2)). The pLDDT is encoded in the colours on the protein structure (see key). PAE is represented in the square plot to the right.
 {: .figure-caption}

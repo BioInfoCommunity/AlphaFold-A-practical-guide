@@ -21,6 +21,7 @@ Therefore, we recommend using ColabFold because it is more powerful than AlphaFo
 Both applications offer a simple interface: essentially, a form to fill out. For AlphaFold2 Colab, only the protein sequence is required. ColabFold also offers some additional options. The final step is to go to the “Runtime” menu and choose “Run all”.
 
 ![](https://ftp.ebi.ac.uk/pub/training/2024/On-demand/AlphaFold_Colab_and_ColabFold.gif)
+{: style="text-align: center;"}
 
 
 Figure 24. You can predict protein structures online using ColabFold or AlphaFold2 Colab. These options do not require you to install the AlphaFold2 source code.

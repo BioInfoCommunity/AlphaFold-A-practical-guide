@@ -16,6 +16,7 @@ It aims to provide standardised model coordinates and meta-information from all 
 All data on the 3D-Beacons Network is freely available for both academic and commercial use, under the Creative Commons Attribution 4.0 (CC-BY 4.0) licence.
 
 ![](https://ftp.ebi.ac.uk/pub/training/2024/On-demand/3D_Beacons.gif)
+{: style="text-align: center;"}
 
 
 Figure 26. The 3D-Beacons Network is an open collaboration of macromolecular structure providers. You can compare experimentally determined and predicted structures of macromolecules from a range of providers, including AlphaFold Database.

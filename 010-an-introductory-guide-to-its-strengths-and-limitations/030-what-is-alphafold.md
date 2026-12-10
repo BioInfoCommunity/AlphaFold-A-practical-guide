@@ -28,6 +28,7 @@ AlphaFold2 takes the amino acid sequence of a novel protein and aligns it to the
 Crucially, AlphaFold also provides confidence metrics, such as pLDDT, pTM and PAE. If it is not sure about some part of the structure, it will tell you this in the form of a confidence score, enabling critical interpretation (see [Section 3](https://www.ebi.ac.uk/training/online/courses/alphafold/inputs-and-outputs/evaluating-alphafolds-predicted-structures-using-confidence-scores/)).
 
 ![](https://ftp.ebi.ac.uk/pub/training/2024/On-demand/Diagram.gif)
+{: style="text-align: center;"}
 
 
 Figure 3. From Sequence to Structure. AlphaFold2 takes the protein sequence and, in minutes, predicts their 3D structure

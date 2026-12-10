@@ -57,7 +57,7 @@ Dive deeper into the science and see how AlphaFold is transforming research on t
 
 Watch the videos in this playlist to discover how scientists are using AlphaFold2 to fuel their research.
 
-<iframe allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen frameborder="0" height="260" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" src="https://www.youtube-nocookie.com/embed/uLDud7pNiNQ?si=xrjp7pr0Mr4d1y5j" title="YouTube video player" width="500"></iframe>
+<iframe allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen frameborder="0" height="260" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" src="https://www.youtube-nocookie.com/embed/uLDud7pNiNQ?si=xrjp7pr0Mr4d1y5j" title="YouTube video player" width="500" style="display: block; margin: 0 auto; max-width: 100%; aspect-ratio: 500 / 260; height: auto;"></iframe>
 
 Unfolded: Meet the scientists using AlphaFold
 

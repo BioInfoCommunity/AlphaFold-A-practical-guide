@@ -8,6 +8,7 @@ title: 'What’s the best way to access the database?'
 Users can access the predicted structures and their associated confidence metrics from AFDB through four distinct channels: directly from the AFDB web page, via FTP, Google Cloud Public Data, or via Programmatic Access (API).
 
 ![](https://ftp.ebi.ac.uk/pub/training/2024/On-demand/four_ways_to_access.gif)
+{: style="text-align: center;"}
 
 
 Figure 23. Four ways to access predicted protein structures in the AFDB. Clockwise from top left: website, API, BigQuery, FTP download.
