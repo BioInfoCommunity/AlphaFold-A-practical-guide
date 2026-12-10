@@ -24,7 +24,8 @@ Crucially, AlphaFold2 does not simply replicate known protein structures. Indepe
 
 
 
-##### Figure 5. Uncharacterized protein (AlphaFold ID: [AF-A0A849ZK06-F1](https://alphafold.ebi.ac.uk/entry/A0A849ZK06))
+Figure 5. Uncharacterized protein (AlphaFold ID: [AF-A0A849ZK06-F1](https://alphafold.ebi.ac.uk/entry/A0A849ZK06))
+{: .figure-caption}
 
 Predicted to be a ribonucleotide-binding protein with an overall structure that resembles a protein kinase fold, molecular function predicted by DeepFRI ([Barrio-Hernandez et al., 2023](https://doi.org/10.1038/s41586-023-06510-w))
 
@@ -42,6 +43,7 @@ Proteins undergo structural changes when they perform their functions. However, 
 
 
 Figure 6. One of AlphaFold’s limitations is that it is not aware of molecules that bind to proteins, which can affect the protein’s 3D structure. Hexokinase ([Q96Y14](https://www.uniprot.org/uniprotkb/Q96Y14/entry)) adopts distinct conformations in the presence (orange, left) and absence (green, right) of sugar. Notably, AlphaFold’s structure prediction aligns with the sugar-free state (as could be seen both visually and via RMSD value).
+{: .figure-caption}
 
 Sugar-bound PDB ID:[2E2Q](https://www.wwpdb.org/pdb?id=pdb_00002e2q)
 

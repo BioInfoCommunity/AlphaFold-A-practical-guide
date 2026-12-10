@@ -19,6 +19,7 @@ All data on the 3D-Beacons Network is freely available for both academic and com
 
 
 Figure 26. The 3D-Beacons Network is an open collaboration of macromolecular structure providers. You can compare experimentally determined and predicted structures of macromolecules from a range of providers, including AlphaFold Database.
+{: .figure-caption}
 
 ## **Software packages supporting access to AlphaFold**2
 

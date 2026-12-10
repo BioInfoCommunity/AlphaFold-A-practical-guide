@@ -18,6 +18,7 @@ title: 'Choosing how to access AlphaFold2'
 ![](http://www.ebi.ac.uk/training/online/courses/alphafold/wp-content/uploads/sites/259/2024/02/Workflow.png)
 
 Figure 20. A typical workflow with AlphaFold, showing how to predict a protein structure. The workflow starts with the least computationally-intensive approach, only scaling up if that does not work.
+{: .figure-caption}
 
 The pros and cons of the three ways to access AlphaFold.
 

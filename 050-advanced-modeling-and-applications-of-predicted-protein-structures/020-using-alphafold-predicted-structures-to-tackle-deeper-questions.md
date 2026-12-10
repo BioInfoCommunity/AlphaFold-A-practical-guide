@@ -28,7 +28,8 @@ In addition, the ability to compare proteins on the basis of their structure, wh
 
 
 
-##### Figure 27. Example of potential homologs
+Figure 27. Example of potential homologs
+{: .figure-caption}
 
 The human protein epithelial membrane protein 3 (EMP3) (solid, [AF-P54852-F1](https://alphafold.ebi.ac.uk/entry/P54852)) shares surprising similarities with an unknown protein from a C. elegans (transparent, [AF-G5EBZ7-F1](https://alphafold.ebi.ac.uk/entry/G5EBZ7)). This unexpected connection, revealed by the RBSH approach, suggests potential shared functions or evolutionary relationships between these seemingly distant organisms ([Monzon et al., 2022](https://doi.org/10.1093/bioadv/vbac072)).
 

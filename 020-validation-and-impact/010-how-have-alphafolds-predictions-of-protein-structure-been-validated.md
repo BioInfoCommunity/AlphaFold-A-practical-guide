@@ -18,6 +18,7 @@ Google DeepMind entered structure predictions from AlphaFold2 into [CASP14](http
 ![](https://ftp.ebi.ac.uk/pub/training/2024/On-demand/AF_CASP14.gif)
 
 Figure 7. The ten highest scoring entries into CASP14 in 2020, based on their cumulative scores across all proteins attempted. AlphaFold2 was by far the most successful.
+{: .figure-caption}
 
 Previously, overall structure prediction accuracy, measured by global distance from ground truth (GDT\_TS), had only reached about 60. AlphaFold2 scored over 90. This score meant the predicted protein structures closely matched the experimentally-resolved structures. CASP coordinators proclaimed that the protein-folding problem had been “largely solved”, at least for single protein chains.
 
@@ -26,12 +27,14 @@ Google DeepMind previously entered an earlier version of AlphaFold in 2018’s [
 ![](https://www.ebi.ac.uk/training/online/courses/alphafold/wp-content/uploads/sites/259/2026/07/Figure-8-1024x576.png)
 
 Figure 8. Overall success at protein structure prediction in CASPs over the years. AlphaFold drove rapid improvements in 2018 and 2020.
+{: .figure-caption}
 
 Google DeepMind did not directly participate in [CASP15](https://predictioncenter.org/casp15/index.cgi) in 2022. However, all the top performers used modified or customised versions of AlphaFold2. Because Google DeepMind released the source code for AlphaFold, other researchers were able to build on it and in some cases outperform the standard version of the software ([Elofsson, 2023](https://doi.org/10.1016/j.sbi.2023.102594); [Kryshtafovych et al., 2023](https://onlinelibrary.wiley.com/doi/10.1002/prot.26617)).
 
 ![](https://www.ebi.ac.uk/training/online/courses/alphafold/wp-content/uploads/sites/259/2026/07/Figure-9-1024x576.png)
 
 Figure 9. The highest-scoring entries in CASP15 in 2022. All top performers used some version of AlphaFold2 in their predictions.
+{: .figure-caption}
 
 ## **Subsequent evidence from structural biology**
 
@@ -54,7 +57,8 @@ AlphaFold2 structures are still a good fit when proteins are in solution, as opp
 
 
 
-##### Figure 10. Specialized acyl carrier protein protein
+Figure 10. Specialized acyl carrier protein protein
+{: .figure-caption}
 
 Notably, AlphaFold’s prediction (AlphaFold ID: [AF-Q6N882-F1](https://alphafold.ebi.ac.uk/entry/Q6N882)) demonstrates a closer match to the NMR structure (green, PDB ID: [2LPK](https://doi.org/10.2210/pdb2lpk/pdb)) than the corresponding X-ray crystal structure (grey, PDB ID: [3LMO](https://doi.org/10.2210/pdb3lmo/pdb)) ([Tejero et al., 2022](https://doi.org/10.3389/fmolb.2022.877000))
 

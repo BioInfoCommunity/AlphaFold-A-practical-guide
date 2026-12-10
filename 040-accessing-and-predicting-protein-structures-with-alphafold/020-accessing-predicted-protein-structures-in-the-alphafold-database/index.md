@@ -19,6 +19,7 @@ Users can search by the protein name, UniProt accession number or protein sequen
 
 
 Figure 21. You can search the AFDB in many ways, including: protein name, gene name, UniProt ID, organism name and amino acid sequence
+{: .figure-caption}
 
 Every predicted protein structure has a dedicated page. This contains a visualisation of the structure, plus instant access to the pLDDT scores and PAE plot. This allows fast judgement of the prediction quality for the individual structures. The structure page also contains related links and information, including a link to the protein’s UniProt page and information on the protein’s function and structural cluster.
 
@@ -29,6 +30,7 @@ The data files in the archive are versioned, and previous versions are available
 ![](https://www.ebi.ac.uk/training/online/courses/alphafold/wp-content/uploads/sites/259/2026/07/Figure-22-1024x576.png)
 
 Figure 22. Timeline of key milestones in the development and use of the AlphaFold Protein Structure Database (AFDB), developed by Google DeepMind and EMBL-EBI in partnership.
+{: .figure-caption}
 
 <!-- Standout / callout box -->
 <div class="af-callout" role="note" aria-label="Further training">

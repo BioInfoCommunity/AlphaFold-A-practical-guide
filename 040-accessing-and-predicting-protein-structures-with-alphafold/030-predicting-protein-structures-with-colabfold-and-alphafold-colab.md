@@ -24,6 +24,7 @@ Both applications offer a simple interface: essentially, a form to fill out. For
 
 
 Figure 24. You can predict protein structures online using ColabFold or AlphaFold2 Colab. These options do not require you to install the AlphaFold2 source code.
+{: .figure-caption}
 
 Running the Colabs and generating the prediction can take minutes to hours, depending on the length of your protein and on the type of GPU assigned to you by Colab.
 

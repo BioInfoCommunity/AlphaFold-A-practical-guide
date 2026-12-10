@@ -24,7 +24,8 @@ AlphaFold2 has enabled researchers to describe the structures of very large prot
 
 
 
-##### Figure 12. Human nuclear pore complex (dilated) (PDB ID: [7R5J](https://www.wwpdb.org/pdb?id=pdb_00007r5j))
+Figure 12. Human nuclear pore complex (dilated) (PDB ID: [7R5J](https://www.wwpdb.org/pdb?id=pdb_00007r5j))
+{: .figure-caption}
 
 AlphaFold2 was used to resolve structures of individual nucleoporin proteins. [(Mosalaganti et al., 2022)](https://doi.org/10.1126/science.abm9506)
 

@@ -19,6 +19,7 @@ You need to register using your Google account to use AlphaFold Server. However,
 ![](http://www.ebi.ac.uk/training/online/courses/alphafold/wp-content/uploads/sites/259/2025/06/Screenshot-2025-06-24-at-16.29.09.png)
 
 Figure 39. A screenshot of the AlphaFold Server user interface. The user is preparing to model a protein-DNA complex with calcium and sodium ions.
+{: .figure-caption}
 
 You can use AlphaFold Server to model a structure consisting of one or more of the following types of biological molecule:
 
@@ -40,6 +41,7 @@ AlphaFold Server allows you to control how structural templates are used in your
 ![](http://www.ebi.ac.uk/training/online/courses/alphafold/wp-content/uploads/sites/259/2025/06/Screenshot-2025-06-24-at-16.31.38.png)
 
 Figure 40. A screenshot showing the setting for using PDB templates.
+{: .figure-caption}
 
 Each modelling job is limited to 5,000 tokens, due to the high computational demands of larger structures. One token corresponds to:
 

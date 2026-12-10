@@ -33,6 +33,7 @@ Please note, once you add a PTM and save it, you can’t edit the protein sequen
 ![](http://www.ebi.ac.uk/training/online/courses/alphafold/wp-content/uploads/sites/259/2025/06/Screenshot-2025-06-25-at-17.55.28.png)
 
 Figure 41. A screenshot showing the window for adding post-translational modifications.
+{: .figure-caption}
 
 For DNA and RNA chains, you can add chemical modifications to the corresponding nucleotides. The procedure works exactly as described above for proteins.
 
@@ -43,6 +44,7 @@ To model double-stranded DNA, add the first DNA entity and fill in the sequence,
 ![](http://www.ebi.ac.uk/training/online/courses/alphafold/wp-content/uploads/sites/259/2025/06/Screenshot-2025-06-24-at-16.53.32.png)
 
 Figure 42. A screenshot showing the input interface for defining a DNA entity, including options to specify sequence, add modifications, or generate the reverse complement.
+{: .figure-caption}
 
 It is possible to change the order of the entities. Simply drag the entities using the grey two-by-three dots ⋮⋮ to their left until you get the correct order. AlphaFold Server normally sticks to your input order, so you should find the entities in the same order in the modelled structure and output mmCIF files. However, there is one exception: the mmCIF standard dictates that ligands and ions must be listed last, so AlphaFold Server may reorder the inputs to put them last.
 
@@ -59,6 +61,7 @@ Check that all inputs are correct. You may also want to note the number of remai
 ![](http://www.ebi.ac.uk/training/online/courses/alphafold/wp-content/uploads/sites/259/2025/06/Screenshot-2025-06-25-at-18.13.35.png)
 
 Figure 43. The History list, showing multiple jobs on the AlphaFold Server. The top one is running, the others have finished.
+{: .figure-caption}
 .
 
 ## Results
@@ -87,5 +90,6 @@ Once the job is finished, clicking on its row will get you to the results page. 
 ![](http://www.ebi.ac.uk/training/online/courses/alphafold/wp-content/uploads/sites/259/2025/06/Screenshot-2025-06-24-at-17.06.35.png)
 
 Figure 44. A sample results page on the AlphaFold Server
+{: .figure-caption}
 
 You can download all modelling results in a single zip file. It contains atomic coordinates of the predicted structures in the mmCIF format and additional information about confidence scores in the JSON files (for more details on the outputs, see [Interpreting results from AlphaFold Server](https://bioinfocommunity.github.io/AlphaFold-A-practical-guide/en/alphafold-3-and-alphafold-server/alphafold-server-your-gateway-to-alphafold-3/interpreting-results-from-alphafold-server/)).

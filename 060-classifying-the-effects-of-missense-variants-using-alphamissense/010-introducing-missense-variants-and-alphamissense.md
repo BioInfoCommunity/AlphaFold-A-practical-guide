@@ -27,5 +27,6 @@ To verify that AlphaMissense successfully predicted the pathogenicity of missens
 
 
 Figure 31. AlphaMissense surpasses other computational methods on predicting the effects of missense variants from ClinVar. Methods highlighted in grey were trained directly on ClinVar; this led to potentially inflated performance metrics, as some training variants are included in this set.
+{: .figure-caption}
 
 1. Disclaimer: “AlphaFold is a research tool and its outputs have varying levels of confidence. The information provided in these modules and by AlphaFold (including in the AlphaFold Database) is provided free of charge, strictly as-is and without representation or warranty of any kind. We are not responsible for the accuracy, reliability, availability, effectiveness, or correct use of this information or for any impact from ongoing use of such information. If you rely on any such information, you do so solely at your own risk. These modules, AlphaFold and its outputs are not intended for, have not been validated for, and are not approved for clinical use. You should not use any of this information for clinical purposes or rely on it for medical or other professional advice. Any content regarding those topics is provided for informational purposes only and is not a substitute for advice from a qualified professional.”

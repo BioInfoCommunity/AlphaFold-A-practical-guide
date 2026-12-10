@@ -17,6 +17,7 @@ The AFDB update significantly aids researchers in identifying structural areas t
 
 
 Figure 33. AlphaFold Database showing AlphaMissense data integration for [Rab-like protein 2A.](https://alphafold.ebi.ac.uk/entry/AF-Q9UBK7-F1?activeTab=annotations)
+{: .figure-caption}
 
 ## **Further information**
 

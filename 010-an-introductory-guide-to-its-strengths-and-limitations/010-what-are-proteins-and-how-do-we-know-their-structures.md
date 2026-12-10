@@ -43,6 +43,7 @@ This essential coronavirus protease processes the polyproteins translated from t
 A tiny clockmaker that orchestrates the daily rhythms of cyanobacteria. KaiA regulates other proteins in a 24-hour cycle, like a metronome for time. To keep the rhythm on track, it senses light and other cues
 
 Figure 1. The 3D structures depicted in this figure provide a visual journey into the functional diversity of proteins.
+{: .figure-caption}
 
 ## **The struggle to determine protein structures**
 
@@ -54,6 +55,7 @@ However, despite the progress made in experimental techniques, determining prote
 
 
 Figure 2. Unlocking protein structures. Three experimental methods used
+{: .figure-caption}
 for determining protein structure: X-ray, NMR and cryo-EM. AlphaFold2, a powerful AI-driven method, has
 revolutionised the field by predicting protein structures with remarkable accuracy. Source: [What Is AlphaFold? | NEJM](https://youtu.be/7q8Uw3rmXyE) , “A Holy Grail — The Prediction of Protein Structure” ([Altman, 2023](https://doi.org/10.1056/nejmcibr2307735))
 
