@@ -41,5 +41,6 @@ AlphaFold2 then performs an iterative process called “recycling”. It feeds t
 
 
 This video presents the intermediate structure trajectory of the CASP14 target T1044, a large (2180 residues) and multi-domain RNA polymerase, predicted by AlphaFold2. Observe the differential folding rates of individual domains, with some folding quickly and others requiring more time. Watch the AlphaFold’s prediction process, as it recycles its predictions to refine the final structure ([Jumper et al., 2021](https://www.nature.com/articles/s41586-021-03819-2#Sec20)).
+{: .figure-caption}
 
 For additional technical details, please refer to the Supplementary Information in the original AlphaFold2 paper. This contains a detailed description of the neural network architecture and training set ([Jumper et al., 2021](https://doi.org/10.1038/s41586-021-03819-2)).
