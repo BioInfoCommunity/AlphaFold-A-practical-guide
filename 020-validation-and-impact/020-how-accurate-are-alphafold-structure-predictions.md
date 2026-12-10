@@ -30,7 +30,8 @@ Of the side chains predicted by AlphaFold2, 7% are not compatible with the exper
 
 
 
-##### Figure 11. Phenylalanine hydroxylase
+Figure 11. Phenylalanine hydroxylase
+{: .figure-caption}
 
 While overall structural alignment is evident, several side chains (the smaller, branching structures extending from the main protein backbone) in the AlphaFold model ([AF-Q818B4-F1](https://alphafold.ebi.ac.uk/entry/Q818B4)) are positioned incorrectly compared to those in the deposited model (grey, PDB ID: [7VGM](https://doi.org/10.2210/pdb7VGM/pdb))
 

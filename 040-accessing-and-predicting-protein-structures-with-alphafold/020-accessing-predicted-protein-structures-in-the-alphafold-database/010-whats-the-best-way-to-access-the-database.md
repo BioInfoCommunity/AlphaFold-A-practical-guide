@@ -11,6 +11,7 @@ Users can access the predicted structures and their associated confidence metric
 
 
 Figure 23. Four ways to access predicted protein structures in the AFDB. Clockwise from top left: website, API, BigQuery, FTP download.
+{: .figure-caption}
 
 * If you only need to access AFDB occasionally, using the website may be the best option. The site is easy to use and does not require any coding experience.
 * If you need to download big datasets, such as proteomes, [FTP](https://ftp.ebi.ac.uk/pub/databases/alphafold/) is likely to be your best option as it offers scalability.

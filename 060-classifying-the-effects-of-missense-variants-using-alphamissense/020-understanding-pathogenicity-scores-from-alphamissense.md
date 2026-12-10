@@ -21,6 +21,7 @@ These cutoffs were determined using precision and recall curves to ensure 90% pr
 
 
 Figure 32. Precision and recall of AlphaMissense predictions on the ClinVar test set. Blue curves represent precision and recall for variants labeled benign (AlphaMissense score 0, 0.5), while red curves represent variants labeled as pathogenic (AlphaMissense score 0.5, 1). Classification thresholds were set to achieve 90% precision for both benign and pathogenic classifications. Variants not meeting this 90% precision threshold were defined as ambiguous. The dotted line indicates the expected precision, calculated as the average predicted probability of a variant being pathogenic or benign.
+{: .figure-caption}
 
 ## **Applications of AlphaMissense**
 

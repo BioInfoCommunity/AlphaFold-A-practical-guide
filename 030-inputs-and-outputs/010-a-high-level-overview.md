@@ -11,6 +11,7 @@ title: 'AlphaFold2: A high-level overview'
 
 
 Figure 13. High-level overview of how AlphaFold2 predicts a protein’s structure from its amino acid sequence.
+{: .figure-caption}
 
 ## **The role of multiple sequence alignment (MSA)**
 

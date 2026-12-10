@@ -35,6 +35,7 @@ Additionally, AlphaFold2 requires local access to a large number of genetic data
 
 
 Figure 25. The AlphaFold2 source code is freely available, so anyone can install it if they have a suitable system. All the necessary information is in README.
+{: .figure-caption}
 
 **Considerations for running your first structure predictions**
 

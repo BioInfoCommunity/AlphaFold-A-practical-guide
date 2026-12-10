@@ -12,6 +12,7 @@ Therefore, PAE is effectively a measure of how confident AlphaFold2 is that the 
 ![](https://ftp.ebi.ac.uk/pub/training/2024/On-demand/alphafold.gif)
 
 Figure 16. A sample PAE (Predicted Aligned Error) plot, showing regions of high confidence (dark green) and low confidence (pale green) for the predicted structure of ferrous iron transport protein B (AlphaFold ID: [AF-Q12XU1-F1](https://alphafold.ebi.ac.uk/entry/Q12XU1)).
+{: .figure-caption}
 
 A low PAE score between two residues from two different domains means low predicted error. This in turn means AlphaFold2 is confident in the position of these residues. Conversely, a high PAE score means that AlphaFold2 is not confident in their relative position.
 
@@ -30,7 +31,8 @@ Ignoring the PAE score can lead to misinterpretation of the relative position of
 
 ![Description of the image](http://www.ebi.ac.uk/training/online/courses/alphafold/wp-content/uploads/sites/259/2024/01/Screenshot-2024-01-08-at-11.24.21.png)
 
-##### Figure 17. Mediator of DNA damage checkpoint protein 1
+Figure 17. Mediator of DNA damage checkpoint protein 1
+{: .figure-caption}
 
 Explore the interactive PAE (Predicted Aligned Error) visualisation directly on the AlphaFold Protein Structure Database ([AF-Q14676-F1](https://alphafold.ebi.ac.uk/entry/Q14676))
 
@@ -43,6 +45,7 @@ If you are viewing the PAE plot on the AFDB, you can select a region of the plot
 ![](https://ftp.ebi.ac.uk/pub/training/2024/On-demand/pae-plddt.gif)
 
 Figure 18. PAE and pLDDT plots for Sphingomyelinase (AlphaFold ID: [AF-P9WKQ0-F1](https://alphafold.ebi.ac.uk/entry/P9WKQ0)). The pLDDT is encoded in the colours on the protein structure (see key). PAE is represented in the square plot to the right
+{: .figure-caption}
 
 
 ---
@@ -95,3 +98,4 @@ PAE scores should always be interpreted in conjunction with other confidence sco
 ![](https://ftp.ebi.ac.uk/pub/training/2024/On-demand/exportin-pae-plddt.gif)
 
 Figure 19. PAE and pLDDT plots for Exportin-4 (AlphaFold ID: [AF-A0A1I9LPW2-F1](https://alphafold.ebi.ac.uk/entry/A0A1I9LPW2)). The pLDDT is encoded in the colours on the protein structure (see key). PAE is represented in the square plot to the right.
+{: .figure-caption}

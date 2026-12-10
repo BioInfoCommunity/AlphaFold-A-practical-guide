@@ -17,6 +17,7 @@ The pLDDT score can vary significantly along a protein chain. This means AlphaFo
 
 
 Figure 14. Sample pLDDT (predicted Local Distance Difference Test) for a predicted protein structure. Different colours indicate AlphaFold2’s level of confidence in its prediction (see key).
+{: .figure-caption}
 
 There are two classes of reasons why AlphaFold2 will assign a low confidence to a region of a protein. It may be that that region is naturally highly flexible or intrinsically disordered, in which case it does not have any well-defined structure. Alternatively, the region may have a predictable structure but AlphaFold2 does not have enough information to predict it with confidence. Both scenarios will typically give rise to a pLDDT below 50.
 

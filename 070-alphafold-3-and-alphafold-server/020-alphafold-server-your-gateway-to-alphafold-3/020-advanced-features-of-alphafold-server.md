@@ -22,6 +22,7 @@ Once your JSON file is prepared, click the ‘Upload JSON’ button to upload it
 ![](http://www.ebi.ac.uk/training/online/courses/alphafold/wp-content/uploads/sites/259/2025/06/Screenshot-2025-06-24-at-17.10.52.png)
 
 Figure 43. A screenshot to show the window dialogue for uploading JSON inputs.
+{: .figure-caption}
 
 ## Sampling multiple seeds
 
@@ -34,6 +35,7 @@ Select the “Clone and reuse” option in the vertical ellipsis menu of a job i
 ![](http://www.ebi.ac.uk/training/online/courses/alphafold/wp-content/uploads/sites/259/2025/06/Screenshot-2025-06-25-at-18.29.22.png)
 
 Figure 46. The “Confirm and submit job” dialogue, where you can edit the seed value. The recommended default option is to use auto-generated random seeds, as shown here.
+{: .figure-caption}
 
 ## Reproducing jobs
 
@@ -46,3 +48,4 @@ The exact seed value for the reproduced job is displayed on the Results page and
 ![](http://www.ebi.ac.uk/training/online/courses/alphafold/wp-content/uploads/sites/259/2025/06/Screenshot-2025-06-25-at-18.33.38.png)
 
 Figure 44. A sample results page on the AlphaFold Server
+{: .figure-caption}

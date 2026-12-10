@@ -22,6 +22,7 @@ The updated model architecture means that AlphaFold 3 sometimes produces categor
 ![](http://www.ebi.ac.uk/training/online/courses/alphafold/wp-content/uploads/sites/259/2025/06/Screenshot-2025-06-24-at-13.58.55.png)
 
 Figure 38. AlphaFold 3 prediction of a nuclear pore complex . Shown are the ground-truth structure (left) of a nuclear pore complex (PDB: [7F60](https://www.wwpdb.org/pdb?id=pdb_00007f60)) with 1,854 unresolved residues, alongside predictions from AlphaFold-Multimer v.2.3 (middle) and AlphaFold 3 (right). While AlphaFold 3’s hallucinated regions in disordered areas are typically indicated by very low confidence scores, they can sometimes form ordered structures (e.g., alpha-helices) rather than the expected ribbon-like appearance characteristic of AlphaFold 2’s disordered region predictions.
+{: .figure-caption}
 
 AlphaFold 3 does not always respect chirality when predicting the conformations of small molecules. On the PoseBusters benchmark, it has a chirality violation rate of 4.4% ([Abramson et al., 2024](https://doi.org/10.1038/s41586-024-07487-w)).
 

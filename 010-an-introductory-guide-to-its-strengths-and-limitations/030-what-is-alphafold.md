@@ -31,6 +31,7 @@ Crucially, AlphaFold also provides confidence metrics, such as pLDDT, pTM and PA
 
 
 Figure 3. From Sequence to Structure. AlphaFold2 takes the protein sequence and, in minutes, predicts their 3D structure
+{: .figure-caption}
 
 ## **AlphaFold milestones**
 
@@ -43,6 +44,7 @@ Since AlphaFold2’s release in 2021, it has seen rapid and widespread adoption.
 ![](https://www.ebi.ac.uk/training/online/courses/alphafold/wp-content/uploads/sites/259/2026/07/Figure-4-alphafold-1024x576.png)
 
 Figure 4. The number of scientific papers and preprints citing the key AlphaFold2 paper ([Jumper et al., 2021](https://doi.org/10.1038/s41586-021-03819-2)) every month since its publication in July 2021.
+{: .figure-caption}
 
 
 
