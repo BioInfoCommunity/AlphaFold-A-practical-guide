@@ -23,6 +23,6 @@ Figure 33. AlphaFold Database showing AlphaMissense data integration for [Rab-li
 
 If you are interested in a deeper dive into AlphaMissense, we recommend you watch our webinar “AlphaMissense predictions for human genetic variation research”. It details how AlphaMissense data can be accessed and visualised by researchers studying human genetics variations.
 
-<iframe allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen frameborder="0" height="281" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" src="https://www.youtube-nocookie.com/embed/49E9m3XcgjU?feature=oembed" title="AlphaMissense predictions for human genetic variation research" width="500"></iframe>
+<iframe allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen frameborder="0" height="281" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" src="https://www.youtube-nocookie.com/embed/49E9m3XcgjU?feature=oembed" title="AlphaMissense predictions for human genetic variation research" width="500" style="display: block; margin: 0 auto; max-width: 100%; aspect-ratio: 500 / 281; height: auto;"></iframe>
 
 The webinar also demonstrates how EMBL-EBI resources have incorporated AlphaMissense data.
