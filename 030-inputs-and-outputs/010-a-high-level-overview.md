@@ -36,7 +36,7 @@ AlphaFold2’s structure module takes both the updated pair representation and t
 
 AlphaFold2 then performs an iterative process called “recycling”. It feeds the MSA, the pair representations and the 3D structure back to the neural network, and generates a new 3D structure. This process is repeated three times, allowing AlphaFold2 to improve the accuracy of the final structure.
 
-[](https://static-content.springer.com/esm/art%3A10.1038%2Fs41586-021-03819-2/MediaObjects/41586_2021_3819_MOESM4_ESM.mp4)
+<video controls height="300" loop src="https://static-content.springer.com/esm/art%3A10.1038%2Fs41586-021-03819-2/MediaObjects/41586_2021_3819_MOESM4_ESM.mp4" style="padding-top: 20px;" width="400"></video>
 
 
 This video presents the intermediate structure trajectory of the CASP14 target T1044, a large (2180 residues) and multi-domain RNA polymerase, predicted by AlphaFold2. Observe the differential folding rates of individual domains, with some folding quickly and others requiring more time. Watch the AlphaFold’s prediction process, as it recycles its predictions to refine the final structure ([Jumper et al., 2021](https://www.nature.com/articles/s41586-021-03819-2#Sec20)).
