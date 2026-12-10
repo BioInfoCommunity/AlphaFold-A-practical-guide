@@ -22,14 +22,7 @@ Biological macromolecules, such as proteins and nucleic acids, rarely work in is
 
 
 
-Crystal structure of β-D-glucosidase from Aspergillus fumigatus (PDB ID: [5FJI](https://www.wwpdb.org/pdb?id=pdb_00005fji)) displays extensive N-glycosylation
-{: .figure-caption}
-
-Crystal structure of NF-κB p52 homodimer bound to P-Selectin κB DNA (PDB ID: [7CLI](https://www.wwpdb.org/pdb?id=pdb_00007cli)) showcases a critical protein-DNA interaction
-{: .figure-caption}
-
-Figure 34. Diverse macromolecular interactions revealed by 3D structures.
-{: .figure-caption}
+<iframe src="../../assets/figure-34-molstar.html" title="Interactive molecular structures for Figure 34" style="width: 100%; height: 1050px; border: 0;" loading="lazy"></iframe>
 
 To fully understand cellular functions, we need accurate structures of complete biological complexes that include all of these molecules and modifications.
 
