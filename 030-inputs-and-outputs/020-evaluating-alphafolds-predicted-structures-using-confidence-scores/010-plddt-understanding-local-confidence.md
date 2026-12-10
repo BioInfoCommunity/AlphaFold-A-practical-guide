@@ -14,6 +14,7 @@ On this basis, a pLDDT above 90 would be taken as the highest accuracy category,
 The pLDDT score can vary significantly along a protein chain. This means AlphaFold2 can be very confident in the structure of some parts of the protein, but less confident in other regions. This gives users an indication of which parts of the predicted structure may be reliable and which are unlikely to be ([Guo et al., 2022](https://doi.org/10.1038/s41598-022-14382-9)).
 
 ![](https://ftp.ebi.ac.uk/pub/training/2024/On-demand/pLDDT_fixed.gif)
+{: style="text-align: center;"}
 
 
 Figure 14. Sample pLDDT (predicted Local Distance Difference Test) for a predicted protein structure. Different colours indicate AlphaFold2’s level of confidence in its prediction (see key).

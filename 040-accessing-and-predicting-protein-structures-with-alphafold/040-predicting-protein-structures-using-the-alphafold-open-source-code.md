@@ -32,6 +32,7 @@ Additionally, AlphaFold2 requires local access to a large number of genetic data
 **Note:** Your use of these databases is subject to their terms and conditions and/or licence provisions. You should check you can comply with any applicable restrictions or terms and conditions before use.
 
 ![](https://ftp.ebi.ac.uk/pub/training/2024/On-demand/source_code.gif)
+{: style="text-align: center;"}
 
 
 Figure 25. The AlphaFold2 source code is freely available, so anyone can install it if they have a suitable system. All the necessary information is in README.

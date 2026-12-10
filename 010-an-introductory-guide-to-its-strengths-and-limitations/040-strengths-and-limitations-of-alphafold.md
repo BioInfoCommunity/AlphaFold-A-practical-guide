@@ -40,6 +40,7 @@ AlphaFold2 struggles to predict the structures of “orphan” proteins – thos
 Proteins undergo structural changes when they perform their functions. However, these different conformations are only described for a minority of the proteins in the PDB. By default, AlphaFold2 does not capture such conformational changes, as it was designed to predict static structures, i.e. structural snapshots. However, researchers have found that, by applying certain tricks, one can force AlphaFold2 to produce a different conformation of the protein (see section “[Advanced modelling and applications of predicted protein structures](https://www.ebi.ac.uk/training/online/courses/alphafold/advanced-modeling-and-applications-of-predicted-protein-structures/)“).
 
 ![](https://ftp.ebi.ac.uk/pub/training/2024/On-demand/PDBe_KB_2.gif)
+{: style="text-align: center;"}
 
 
 Figure 6. One of AlphaFold’s limitations is that it is not aware of molecules that bind to proteins, which can affect the protein’s 3D structure. Hexokinase ([Q96Y14](https://www.uniprot.org/uniprotkb/Q96Y14/entry)) adopts distinct conformations in the presence (orange, left) and absence (green, right) of sugar. Notably, AlphaFold’s structure prediction aligns with the sugar-free state (as could be seen both visually and via RMSD value).
